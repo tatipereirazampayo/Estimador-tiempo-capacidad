@@ -1,0 +1,6 @@
+{
+  "name": "Estimador de Tiempo y Capacidad",
+  "description": "Herramienta web para estimar el número mínimo de vehículos requeridos y el tiempo total estimado en horas para entregas logísticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
